@@ -48,6 +48,19 @@ MAKEFUN_OUTPUT_DIR=out python3 main.py
 cat out/entry.txt
 ```
 
+## Verification
+
+- `main.py` run twice locally with different `MAKEFUN_OUTPUT_DIR` values:
+  byte-identical `entry.txt` both times, 746 characters (gate: 1–1000),
+  UTF-8, not whitespace-only, and byte-identical to the judged draft.
+- Practice judging: three drafts were compared pairwise in both orders
+  against the published judge brief with the house judge model
+  (z-ai/glm-5.3-flash). The submitted draft won all four of its games;
+  the other two drafts won one game each against each other and lost to
+  this one. The deciding point in every verdict was naming the free host
+  (Netlify) and a second contact source (Maps/Facebook), which is what
+  makes the playbook followable without further research.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
